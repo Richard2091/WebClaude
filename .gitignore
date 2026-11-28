@@ -1,0 +1,21 @@
+# 从 Claude 桌面版安装包提取的文件，属于 Anthropic，绝不能提交
+vendor/
+
+# 运行时数据：访问令牌、Cookie 签名密钥、会话记录
+data/
+
+# 日志
+logs/
+
+node_modules/
+.DS_Store
+Thumbs.db
+.claude/
+
+# 本地环境与编辑器文件
+.env
+.env.*
+*.log
+npm-debug.log*
+.vscode/
+.idea/

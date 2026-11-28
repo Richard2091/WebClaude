@@ -1,0 +1,31 @@
+{
+  "name": "webclaude",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Use the Claude desktop app's Code tab from any browser, powered by the claude CLI on your own machine. Unofficial; not affiliated with Anthropic.",
+  "license": "MIT",
+  "author": "Richard2091",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Richard2091/WebClaude.git"
+  },
+  "homepage": "https://github.com/Richard2091/WebClaude#readme",
+  "bugs": "https://github.com/Richard2091/WebClaude/issues",
+  "keywords": [
+    "claude-code",
+    "claude",
+    "web-ui",
+    "self-hosted",
+    "remote",
+    "cli"
+  ],
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "start": "node server/index.js",
+    "test": "node test/security-test.js && node test/roots-test.js"
+  }
+}
